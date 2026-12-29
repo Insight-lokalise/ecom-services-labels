@@ -17,7 +17,7 @@
     "customerDocSelectUserText1": "Users with access to Current Session Web Group",
     "public": "Public",
     "headlineCustomerDoc": "Customer Documents - Management",
-    "invalidDocumentType": "Invalid Document Type, allowed Types: XLS, XLSX, PDF, PPT, PPTX, DOC, DOCX",
+    "invalidDocumentType": "Invalid Document Type, allowed Types: XLS, XLSX, PDF, PPTX, DOCX",
     "SearchButton": "Search",
     "updateButton": "Update",
     "documentTitle": "Document Title",

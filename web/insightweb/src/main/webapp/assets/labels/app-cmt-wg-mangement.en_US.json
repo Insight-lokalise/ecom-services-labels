@@ -202,6 +202,7 @@
     "webGroupMessageCenter": "Manage Web Group: Message Center",
     "internalCatalog": "Internal Catalog",
     "webGroupCustomerDocs": "Manage Web Group: Customer Documents",
-    "webGroupContactNDispWeb": "Display on Web"
+    "webGroupContactNDispWeb": "Display on Web",
+    "fileUploadFailed": "File upload failed. Please select a valid file and try again."
   }
 }
